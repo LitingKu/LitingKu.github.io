@@ -12,6 +12,7 @@ You can edit every file below right on GitHub: open the file, click the ✏️ p
 | "About me" text | `_pages/about.md` |
 | Publications (paper and code links) | `_pages/publications.md` |
 | Talks, posters and awards | `_pages/talks-awards.md` |
+| Leadership and service | `_pages/service.md` |
 | Profile photo | replace `images/profile.jpg` (a square photo works best) |
 | CV | replace `files/LitingKu_CV.pdf` with the new PDF (keep the same file name); the CV tab (`_pages/cv.html`) shows it automatically. Same for the résumé: `files/LitingKu_Resume.pdf` |
 | Top menu links | `_data/navigation.yml` |
