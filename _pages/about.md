@@ -7,7 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-<!-- ✏️ DRAFT bio written from your CV. Replace it with your own wording any time. -->
 I am a Ph.D. student in BDADS (Biostatistics) at the <a href="https://gsbs.uth.edu" target="_blank">MD Anderson Cancer Center UTHealth Houston Graduate School of Biomedical Sciences</a>, advised by <a href="https://faculty.mdanderson.org/profiles/ziyi_li.html" target="_blank">Dr. Ziyi Li</a> and <a href="https://faculty.mdanderson.org/profiles/liang_li.html" target="_blank">Dr. Liang Li</a>. My dissertation research focuses on **statistical modeling of spatially resolved cell–cell interactions in spatial transcriptomics**.
 
 I develop statistical frameworks for high-dimensional spatial transcriptomics data that identify where in a tissue, and between which cell types, cells are communicating. My work draws on statistical modeling, hypothesis testing and large-scale benchmarking, and I evaluate new methods through simulation studies, real-data analyses and comparisons with existing tools. This work includes <a href="https://github.com/LitingKu/SpaCCI" target="_blank">SpaCCI</a>, an R package for spatially aware cell–cell interaction analysis, and a <a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">benchmark of cell–cell interaction tools</a> published in <em>Genome Biology</em>. I also collaborate with biomedical researchers on single-cell and spatial transcriptomics studies in cancer and other diseases, from designing statistical analysis plans to building the analysis workflows.
