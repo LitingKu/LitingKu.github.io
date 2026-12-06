@@ -29,7 +29,7 @@ author_profile: false
 (function () {
   var url = "/files/LitingKu_CV.pdf";
   var box = document.getElementById("cv-pages");
-  if (!window.pdfjsLib) return; // keep the fallback link
+  if (!window.pdfjsLib) { return; }
   pdfjsLib.GlobalWorkerOptions.workerSrc =
     "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
   pdfjsLib.getDocument(url).promise.then(function (pdf) {
