@@ -2,6 +2,7 @@
 title: "Benchmarking Cell–Cell Interaction Tools for Spatial Transcriptomics"
 excerpt: "Code and analysis workflows for our <em>Genome Biology</em> (2026) benchmark of methods that infer cell–cell interactions from spatially resolved transcriptomics.<br/><img src='/images/projects/benchmark-thumb.jpg'>"
 collection: portfolio
+kind: software
 ---
 
 <a href="https://github.com/LitingKu/Benchmarking-CCI" target="_blank">Code on GitHub</a> · <a href="https://benchmarking-cci.readthedocs.io/en/latest/index.html" target="_blank">Documentation</a> · <a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">Paper</a>

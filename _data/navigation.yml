@@ -14,5 +14,8 @@ main:
   - title: "Talks & Awards"
     url: /talks-awards/
 
-  - title: "Software & Projects"
+  - title: "Software"
     url: /portfolio/
+
+  - title: "Projects"
+    url: /projects/

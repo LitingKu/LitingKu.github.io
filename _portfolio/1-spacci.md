@@ -2,6 +2,7 @@
 title: "SpaCCI: Spatially Aware Cell–Cell Interaction Analysis"
 excerpt: "An R package for detecting ligand–receptor-mediated cell–cell interactions in spatial transcriptomics at local, regional and global scales.<br/><img src='/images/projects/spacci-diagram.jpg'>"
 collection: portfolio
+kind: software
 ---
 
 <a href="https://github.com/LitingKu/SpaCCI" target="_blank">Code on GitHub</a> · <a href="https://litingku.github.io/SpaCCI/" target="_blank">Documentation &amp; tutorials</a> · <a href="https://doi.org/10.1101/2025.06.20.660757" target="_blank">Related paper (bioRxiv)</a>
