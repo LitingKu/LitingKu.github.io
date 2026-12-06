@@ -16,8 +16,12 @@ Before coming to Houston, I received my M.S. in Biostatistics from Yale Universi
 
 **Research interests**
 
-- Statistical modeling and method development for high-dimensional genomic data
+*Statistical methodology*
+- Statistical method development and hypothesis testing (kernel-based and permutation tests, multiple-testing correction)
+- Statistical modeling of high-dimensional genomic data (regression and mixed-effects models)
+- Simulation studies, power analysis and benchmarking of statistical and computational methods
+
+*Applications*
 - Spatial transcriptomics and single-cell genomics
 - Cell–cell communication and the tumor microenvironment
 - Translational cancer research
-- Benchmarking and reproducible, open-source software
