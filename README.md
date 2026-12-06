@@ -1,0 +1,20 @@
+# Li-Ting Ku — personal website
+
+Live at **https://litingku.github.io**. Built with [Academic Pages](https://github.com/academicpages/academicpages.github.io) (Jekyll), the same template as primoku.github.io.
+
+## Where to edit things
+
+You can edit every file below right on GitHub: open the file, click the ✏️ pencil, then **Commit changes**. The site rebuilds by itself in 1–2 minutes.
+
+| What | File |
+|---|---|
+| Name, sidebar bio, location, school, email, GitHub/LinkedIn/Scholar links | `_config.yml` (the `author:` section) |
+| "About me" text and publications list | `_pages/about.md` |
+| Profile photo | replace `images/profile.jpg` (a square photo works best) |
+| CV | replace `files/LitingKu_CV.pdf` with the new PDF (keep the same file name) |
+| Top menu links | `_data/navigation.yml` |
+| Software page | one file per package in `_portfolio/` (copy `1-spacci.md`) |
+
+## Publishing settings
+
+In the repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. The workflow in `.github/workflows/jekyll.yml` builds and publishes the site on every push to `main`.
