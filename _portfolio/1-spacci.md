@@ -4,7 +4,9 @@ excerpt: "An R package for detecting ligand–receptor-mediated cell–cell inte
 collection: portfolio
 ---
 
-<a href="https://github.com/LitingKu/SpaCCI" target="_blank">Code on GitHub</a>
+<a href="https://github.com/LitingKu/SpaCCI" target="_blank">Code on GitHub</a> · <a href="https://doi.org/10.1101/2025.06.20.660757" target="_blank">Related paper (bioRxiv)</a>
+
+SpaCCI was developed for, and applied in, <em>A spatial atlas of chemoradiation therapy in pancreatic cancer identifies cellular and microenvironmental determinants of persister populations</em> (Bernard*, Ku* et al., bioRxiv 2025).
 
 SpaCCI infers cell–cell interactions from spatial transcriptomics data (e.g. 10x Visium). It:
 

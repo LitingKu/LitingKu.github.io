@@ -9,7 +9,9 @@ You can edit every file below right on GitHub: open the file, click the ✏️ p
 | What | File |
 |---|---|
 | Name, sidebar bio, location, school, email, GitHub/LinkedIn/Scholar links | `_config.yml` (the `author:` section) |
-| "About me" text and publications list | `_pages/about.md` |
+| "About me" text | `_pages/about.md` |
+| Publications (paper and code links) | `_pages/publications.md` |
+| Talks, posters and awards | `_pages/talks-awards.md` |
 | Profile photo | replace `images/profile.jpg` (a square photo works best) |
 | CV | replace `files/LitingKu_CV.pdf` with the new PDF (keep the same file name) |
 | Top menu links | `_data/navigation.yml` |
