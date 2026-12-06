@@ -6,9 +6,9 @@ kind: project
 permalink: /projects/tabnet-vs-random-forest/
 ---
 
-<a href="https://github.com/LitingKu/BMI-6334-Deep-Learning-in-Biomedical-Informatics-BMI6334_FA24-/tree/main/Final_Project" target="_blank">Code on GitHub</a> · <a href="/files/Flaredown_TabNet_RF_report.pdf" target="_blank">Report (PDF)</a>
+<a href="https://github.com/LitingKu/BMI-6334-Deep-Learning-in-Biomedical-Informatics-FA25" target="_blank">Code on GitHub</a> · <a href="/files/Flaredown_TabNet_RF_report.pdf" target="_blank">Report (PDF)</a>
 
-*Course project, BMI 6334 Deep Learning in Biomedical Informatics, UTHealth Houston, Fall 2024.*
+*Course project, BMI 6334 Deep Learning in Biomedical Informatics, UTHealth Houston, Fall 2025.*
 
 ## Question
 
