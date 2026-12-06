@@ -1,0 +1,56 @@
+---
+permalink: /cv/
+title: "CV"
+author_profile: false
+---
+
+<style>
+  .cv-toolbar { display: flex; justify-content: flex-end; margin: -0.5em 0 1em; }
+  .cv-download {
+    display: inline-block; padding: 0.45em 1em; border: 1px solid #52adc8; border-radius: 4px;
+    color: #52adc8; text-decoration: none; font-size: 0.9em;
+  }
+  .cv-download:hover { background: #52adc8; color: #fff; text-decoration: none; }
+  #cv-pages canvas {
+    display: block; width: 100%; height: auto; margin: 0 auto 1.2em;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.18); background: #fff;
+  }
+  #cv-status { color: #7a7a7a; font-size: 0.9em; }
+</style>
+
+<div class="cv-toolbar">
+  <a class="cv-download" href="/files/LitingKu_CV.pdf" download>⬇ Download PDF</a>
+</div>
+
+<div id="cv-pages"><p id="cv-status">Loading CV… If it doesn't appear, <a href="/files/LitingKu_CV.pdf">open the PDF here</a>.</p></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function () {
+  var url = "/files/LitingKu_CV.pdf";
+  var box = document.getElementById("cv-pages");
+  if (!window.pdfjsLib) return; // keep the fallback link
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  pdfjsLib.getDocument(url).promise.then(function (pdf) {
+    box.innerHTML = "";
+    var ratio = window.devicePixelRatio || 1;
+    var chain = Promise.resolve();
+    for (var n = 1; n <= pdf.numPages; n++) {
+      (function (n) {
+        chain = chain.then(function () {
+          return pdf.getPage(n).then(function (page) {
+            var width = box.clientWidth || 800;
+            var base = page.getViewport({ scale: 1 });
+            var vp = page.getViewport({ scale: (width / base.width) * ratio });
+            var canvas = document.createElement("canvas");
+            canvas.width = vp.width; canvas.height = vp.height;
+            box.appendChild(canvas);
+            return page.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+          });
+        });
+      })(n);
+    }
+  }).catch(function () { /* fallback link stays visible */ });
+})();
+</script>

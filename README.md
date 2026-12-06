@@ -13,7 +13,7 @@ You can edit every file below right on GitHub: open the file, click the ✏️ p
 | Publications (paper and code links) | `_pages/publications.md` |
 | Talks, posters and awards | `_pages/talks-awards.md` |
 | Profile photo | replace `images/profile.jpg` (a square photo works best) |
-| CV | replace `files/LitingKu_CV.pdf` with the new PDF (keep the same file name) |
+| CV | replace `files/LitingKu_CV.pdf` with the new PDF (keep the same file name); the CV tab (`_pages/cv.html`) shows it automatically |
 | Top menu links | `_data/navigation.yml` |
 | Software page | one file per package in `_portfolio/` (copy `1-spacci.md`) |
 
