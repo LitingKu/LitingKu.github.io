@@ -1,0 +1,12 @@
+# The links in the top menu, in order.
+# To hide a link, put a # in front of its two lines.
+
+main:
+  - title: "About Me"
+    url: /
+
+  - title: "CV"
+    url: /files/LitingKu_CV.pdf
+
+  - title: "Software"
+    url: /portfolio/
