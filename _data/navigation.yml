@@ -8,5 +8,11 @@ main:
   - title: "CV"
     url: /files/LitingKu_CV.pdf
 
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Talks & Awards"
+    url: /talks-awards/
+
   - title: "Software"
     url: /portfolio/

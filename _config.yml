@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # paste your Google Scholar profile URL here
+  googlescholar    : "https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # paste your ORCID URL here
