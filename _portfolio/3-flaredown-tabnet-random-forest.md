@@ -3,6 +3,7 @@ title: "Deep Learning vs. Machine Learning on Patient-Tracked Data: TabNet and R
 excerpt: "Course project (Deep Learning in Biomedical Informatics, UTHealth Houston). Predicting treatments and conditions from symptoms logged by patients with autoimmune and invisible illnesses, comparing a deep learning model for tabular data (TabNet) with a random forest.<br/><img src='/images/projects/flaredown-thumb.jpg'>"
 collection: portfolio
 kind: project
+permalink: /projects/tabnet-vs-random-forest/
 ---
 
 <a href="https://github.com/LitingKu/BMI-6334-Deep-Learning-in-Biomedical-Informatics-BMI6334_FA24-/tree/main/Final_Project" target="_blank">Code on GitHub</a> · <a href="/files/Flaredown_TabNet_RF_report.pdf" target="_blank">Report (PDF)</a>
