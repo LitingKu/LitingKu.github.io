@@ -6,7 +6,7 @@ main:
     url: /
 
   - title: "CV"
-    url: /files/LitingKu_CV.pdf
+    url: /cv/
 
   - title: "Publications"
     url: /publications/
