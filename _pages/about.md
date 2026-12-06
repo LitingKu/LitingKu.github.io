@@ -14,13 +14,13 @@ I develop statistical frameworks for high-dimensional spatial transcriptomics da
 
 More broadly, I am interested in Bayesian inference, which I explored during my Ph.D. rotations, and in machine learning approaches for spatial and single-cell genomics.
 
-Before coming to Houston, I received my M.S. in Biostatistics from Yale University, where I worked on single-cell and T-cell receptor analysis, power calculation for cluster randomized trials, and RNA splicing in cancer. I earned my B.S. in Mathematics from National Taiwan Normal University, spent a year as an exchange student at the University of Oslo, and taught secondary school mathematics in Taipei.
+Before coming to Houston, I received my M.S. in Biostatistics from Yale University. For two years I was a research assistant in the <a href="https://medicine.yale.edu/lab/escobar-hoyos/members/" target="_blank">lab of Dr. Luisa Escobar-Hoyos</a>, analyzing RNA-seq data and alternative splicing in cancer, and I also worked with <a href="https://ysph.yale.edu/profile/hongyu-zhao/" target="_blank">Dr. Hongyu Zhao</a> on single-cell and T-cell receptor analysis. My master's thesis, advised by Dr. Xin Zhou, developed power calculation methods for cluster randomized trials. I earned my B.S. in Mathematics from National Taiwan Normal University, spent a year as an exchange student at the University of Oslo, and taught secondary school mathematics in Taipei.
 
 **Research interests**
 
 *Statistical methodology*
-- Statistical method development and hypothesis testing (kernel-based and permutation tests, multiple-testing correction)
-- Statistical modeling of high-dimensional genomic data (regression and mixed-effects models)
+- Statistical method development and hypothesis testing
+- Statistical modeling of high-dimensional genomic data
 - Simulation studies, power analysis and benchmarking of statistical and computational methods
 - Bayesian inference and machine learning for genomic data
 
