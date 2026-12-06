@@ -20,7 +20,8 @@ Full list on <a href="https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=
     <strong>Benchmarking tools for deciphering cellular crosstalk in spatially-resolved transcriptomics</strong><br>
     <strong>Ku, L-T.</strong>, Bernard, V., Min, J., Yuan, Y., Koay, E. J., Maitra, A., Li, L. and Li, Z.<br>
     <em>Genome Biology</em>, 2026; 27(1):163.<br>
-    <span class="pub-links"><a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">[Paper]</a> <a href="https://github.com/LitingKu/Benchmarking-CCI" target="_blank">[Code]</a></span>
+    <span class="pub-links"><a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">[Paper]</a> <a href="https://github.com/LitingKu/Benchmarking-CCI" target="_blank">[Code]</a> <a href="/portfolio/2-benchmarking-cci/">[Study overview]</a></span><br>
+    <a href="/portfolio/2-benchmarking-cci/"><img src="/images/projects/benchmark-thumb.jpg" alt="Benchmark overview" style="margin-top:8px;max-width:100%;border:1px solid #e5e5e5;border-radius:4px;"></a>
   </li>
   <li>
     <strong>A spatial atlas of chemoradiation therapy in pancreatic cancer identifies cellular and microenvironmental determinants of persister populations</strong><br>

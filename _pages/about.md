@@ -16,7 +16,8 @@ Before coming to Houston, I received my M.S. in Biostatistics from Yale Universi
 
 **Research interests**
 
+- Statistical modeling and method development for high-dimensional genomic data
 - Spatial transcriptomics and single-cell genomics
 - Cell–cell communication and the tumor microenvironment
-- Statistical method development, hypothesis testing and benchmarking
-- Reproducible, open-source software for genomics
+- Translational cancer research
+- Benchmarking and reproducible, open-source software
