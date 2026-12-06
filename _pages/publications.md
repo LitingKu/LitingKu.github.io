@@ -57,10 +57,10 @@ Full list on <a href="https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=
     <span class="pub-links"><a href="https://doi.org/10.1016/j.cell.2026.05.036" target="_blank">[Paper]</a></span>
   </li>
   <li>
-    <strong>Activation of ERK by altered RNA splicing in cancer</strong><br>
-    Zhang, Y., Siraj, M. A., Chakraborty, P. K., Tseng, R., <strong>Ku, L-T.</strong>, … Escobar-Hoyos, L. and Mukherjee, P.<br>
-    <em>bioRxiv</em>, 2022.<br>
-    <span class="pub-links"><a href="https://doi.org/10.1101/2022.08.31.505957" target="_blank">[Preprint]</a></span>
+    <strong>ERK1 splice switching reprograms kinase output to drive resistance to KRAS inhibitors</strong><br>
+    Siraj, M. A., Zhang, Y., Chakraborty, P., Giri, G., Yugawa, D., Tseng, R., <strong>Ku, L-T.</strong>, et al.<br>
+    <span class="pub-status">In invited revision at <em>Nature</em>.</span><br>
+    <span class="pub-links"><a href="https://doi.org/10.1101/2022.08.31.505957" target="_blank">[Earlier preprint (bioRxiv)]</a></span>
   </li>
   <li>
     <strong>REST-AKT-SOX2 signaling drives neuronal lineage state and Midkine-dependent intratumor and tumor-immune communication in SHH-medulloblastoma</strong><br>
