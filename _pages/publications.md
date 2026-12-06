@@ -30,6 +30,12 @@ Full list on <a href="https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=
     <span class="pub-links"><a href="https://doi.org/10.1101/2025.06.20.660757" target="_blank">[Preprint]</a> <a href="https://github.com/LitingKu/SpaCCI" target="_blank">[Code: SpaCCI]</a></span>
   </li>
   <li>
+    <strong>scNAT: a deep learning method for integrating paired single-cell RNA and T cell receptor sequencing profiles</strong><br>
+    Zhu, B., Wang, Y., <strong>Ku, L-T.</strong>, van Dijk, D., Zhang, L., Hafler, D. A. and Zhao, H.<br>
+    <em>Genome Biology</em>, 2023; 24(1):292.<br>
+    <span class="pub-links"><a href="https://doi.org/10.1186/s13059-023-03129-y" target="_blank">[Paper]</a></span>
+  </li>
+  <li>
     <strong>CONTACT: Scalable Detection of Spatially Variable, Cell-Type-Specific Cell–Cell Interactions in High-Resolution Spatial Transcriptomics</strong><br>
     <strong>Ku, L-T.</strong>, Liu, Y., Min, J., Maitra, A., Wang, L., Li, L. and Li, Z.<br>
     <span class="pub-status">Manuscript in preparation.</span>
@@ -49,12 +55,6 @@ Full list on <a href="https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=
     Lei, G., Lu, Z., Xu, Z., Braun, C., Huo, D., … <strong>Ku, L-T.</strong>, … Lin, S. H., Zang, X., Li, Z. and Gan, B.<br>
     <em>Cell</em>, 2026; 189(17):5359–5377.e11.<br>
     <span class="pub-links"><a href="https://doi.org/10.1016/j.cell.2026.05.036" target="_blank">[Paper]</a></span>
-  </li>
-  <li>
-    <strong>scNAT: a deep learning method for integrating paired single-cell RNA and T cell receptor sequencing profiles</strong><br>
-    Zhu, B., Wang, Y., <strong>Ku, L-T.</strong>, van Dijk, D., Zhang, L., Hafler, D. A. and Zhao, H.<br>
-    <em>Genome Biology</em>, 2023; 24(1):292.<br>
-    <span class="pub-links"><a href="https://doi.org/10.1186/s13059-023-03129-y" target="_blank">[Paper]</a></span>
   </li>
   <li>
     <strong>Activation of ERK by altered RNA splicing in cancer</strong><br>
