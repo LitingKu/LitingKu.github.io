@@ -6,7 +6,7 @@ kind: project
 permalink: /projects/crt-power-thesis/
 ---
 
-<a href="/files/LitingKu_MS_Thesis_CRT_Power.pdf" target="_blank">Thesis (PDF)</a>
+<a href="https://github.com/LitingKu/CRT-power-binary-GLMM" target="_blank">Code on GitHub</a> · <a href="/files/LitingKu_MS_Thesis_CRT_Power.pdf" target="_blank">Thesis (PDF)</a>
 
 *M.S. thesis, Department of Biostatistics, Yale School of Public Health, 2023. Advisor: Dr. Xin Zhou.*
 
@@ -23,7 +23,7 @@ The usual way to plan these trials inflates an individually randomized sample si
 
 - **Model:** a parallel two-arm CRT with *I* clusters per arm and *K* people per cluster, analyzed with a logistic GLMM with a normally distributed random cluster effect.
 - **Derivation:** I derived the asymptotic variance of the treatment-effect estimate from the full likelihood. The random effect is integrated out with Gauss–Hermite quadrature, and the variance comes from the inverse of the Fisher information matrix. Power then follows from the Wald test.
-- **Evaluation:** I compared the maximum likelihood power with the standard normal-approximation formula and with "true" power estimated from **100,000 simulated trials** per setting. I varied the outcome prevalence, the direction of the effect, the ICC, the number of clusters and the cluster size (all in R).
+- **Evaluation:** I compared the maximum likelihood power with the standard normal-approximation formula and with "true" power estimated from **100,000 simulated trials** per setting. I varied the outcome prevalence, the direction of the effect, the ICC, the number of clusters and the cluster size (all in R). The R code, including a `PowerCal()` function you can use for your own trial designs, is <a href="https://github.com/LitingKu/CRT-power-binary-GLMM" target="_blank">on GitHub</a>.
 
 ## Results
 
