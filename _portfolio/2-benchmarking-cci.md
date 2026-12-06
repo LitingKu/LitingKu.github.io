@@ -8,7 +8,7 @@ collection: portfolio
 
 This repository contains the source code and analysis workflows used to benchmark computational methods for inferring cell–cell interactions from spatially resolved transcriptomics data.
 
-We compared nine spatial cell–cell interaction tools (CellPhoneDB v3, CellChat v2, SpaTalk, SpatialDM, COMMOT, SCOTIA, NicheDE, SpaCCI and CellNEST) on simulated single-cell and spot-level data and on real 10x Visium, Stereo-seq and Xenium 5K datasets. We evaluated each tool's spatial range, accuracy (precision, recall, F1, specificity), agreement with other tools, and pathway-level results.
+We compared spatial cell–cell interaction tools, including CellPhoneDB v3, CellChat v2, SpaTalk, SpatialDM, COMMOT, SCOTIA, NicheDE, SpaCCI and CellNEST, on simulated single-cell and spot-level data and on real 10x Visium, Stereo-seq and Xenium 5K datasets. We evaluated each tool's spatial range, accuracy (precision, recall, F1, specificity), agreement with other tools, and pathway-level results.
 
 <img src="/images/projects/benchmark-overview.jpg" alt="Overview of the benchmarking study design">
 
