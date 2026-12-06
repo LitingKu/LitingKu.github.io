@@ -6,6 +6,8 @@ kind: project
 permalink: /projects/crt-power-thesis/
 ---
 
+<a href="/files/LitingKu_MS_Thesis_CRT_Power.pdf" target="_blank">Thesis (PDF)</a>
+
 *M.S. thesis, Department of Biostatistics, Yale School of Public Health, 2023. Advisor: Dr. Xin Zhou.*
 
 ## Question
