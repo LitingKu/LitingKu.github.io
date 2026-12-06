@@ -15,7 +15,7 @@ You can edit every file below right on GitHub: open the file, click the ✏️ p
 | Profile photo | replace `images/profile.jpg` (a square photo works best) |
 | CV | replace `files/LitingKu_CV.pdf` with the new PDF (keep the same file name); the CV tab (`_pages/cv.html`) shows it automatically. Same for the résumé: `files/LitingKu_Resume.pdf` |
 | Top menu links | `_data/navigation.yml` |
-| Software page | one file per package in `_portfolio/` (copy `1-spacci.md`) |
+| Software and Projects pages | one file per item in `_portfolio/`; put `kind: software` or `kind: project` in its header to choose the tab |
 
 ## Publishing settings
 

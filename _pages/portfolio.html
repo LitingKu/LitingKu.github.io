@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Software & Projects"
+title: "Software"
 permalink: /portfolio/
 author_profile: true
 ---
@@ -10,5 +10,7 @@ author_profile: true
 More code is on my <a href="https://github.com/LitingKu" target="_blank">GitHub</a>.
 
 {% for post in site.portfolio %}
-  {% include archive-single.html %}
+  {% if post.kind == "software" %}
+    {% include archive-single.html %}
+  {% endif %}
 {% endfor %}
