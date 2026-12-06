@@ -1,9 +1,12 @@
 ---
 title: "SpaCCI: Spatially Aware Cell–Cell Interaction Analysis"
-excerpt: "An R package for detecting ligand–receptor-mediated cell–cell interactions in spatial transcriptomics at local, regional and global scales.<br/><img src='/images/projects/spacci-diagram.jpg'>"
+excerpt: "An R package for detecting ligand–receptor-mediated cell–cell interactions in spatial transcriptomics at local, regional and global scales.<br/><span class='badges'><a href='https://CRAN.R-project.org/package=SpaCCI'><img src='https://cranlogs.r-pkg.org/badges/grand-total/SpaCCI' alt='CRAN downloads (total)'></a> <a href='https://CRAN.R-project.org/package=SpaCCI'><img src='https://www.r-pkg.org/badges/version/SpaCCI' alt='CRAN version'></a> <a href='https://github.com/LitingKu/SpaCCI/stargazers'><img src='https://img.shields.io/github/stars/LitingKu/SpaCCI?style=social' alt='GitHub stars'></a></span><br/><img src='/images/projects/spacci-diagram.jpg'>"
 collection: portfolio
 kind: software
 ---
+
+<style>.badges img{display:inline-block;margin:0 4px 4px 0;vertical-align:middle;}</style>
+<p class="badges"><a href="https://CRAN.R-project.org/package=SpaCCI"><img src="https://cranlogs.r-pkg.org/badges/grand-total/SpaCCI" alt="CRAN downloads (total)"></a> <a href="https://CRAN.R-project.org/package=SpaCCI"><img src="https://www.r-pkg.org/badges/version/SpaCCI" alt="CRAN version"></a> <a href="https://github.com/LitingKu/SpaCCI/stargazers"><img src="https://img.shields.io/github/stars/LitingKu/SpaCCI?style=social" alt="GitHub stars"></a></p>
 
 <a href="https://github.com/LitingKu/SpaCCI" target="_blank">Code on GitHub</a> · <a href="https://litingku.github.io/SpaCCI/" target="_blank">Documentation &amp; tutorials</a> · <a href="https://doi.org/10.1101/2025.06.20.660757" target="_blank">Related paper (bioRxiv)</a>
 

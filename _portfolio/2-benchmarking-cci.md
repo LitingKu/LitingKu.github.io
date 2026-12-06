@@ -1,9 +1,12 @@
 ---
 title: "Benchmarking Cell–Cell Interaction Tools for Spatial Transcriptomics"
-excerpt: "Code and analysis workflows for our <em>Genome Biology</em> (2026) benchmark of methods that infer cell–cell interactions from spatially resolved transcriptomics.<br/><img src='/images/projects/benchmark-thumb.jpg'>"
+excerpt: "Code and analysis workflows for our <em>Genome Biology</em> (2026) benchmark of methods that infer cell–cell interactions from spatially resolved transcriptomics.<br/><span class='badges'><a href='https://doi.org/10.1186/s13059-026-04063-5'><img src='https://img.shields.io/badge/Genome%20Biology-2026-0a7bbc' alt='Genome Biology 2026'></a> <a href='https://benchmarking-cci.readthedocs.io/en/latest/'><img src='https://readthedocs.org/projects/benchmarking-cci/badge/?version=latest' alt='Documentation'></a> <a href='https://github.com/LitingKu/Benchmarking-CCI/stargazers'><img src='https://img.shields.io/github/stars/LitingKu/Benchmarking-CCI?style=social' alt='GitHub stars'></a></span><br/><img src='/images/projects/benchmark-thumb.jpg'>"
 collection: portfolio
 kind: software
 ---
+
+<style>.badges img{display:inline-block;margin:0 4px 4px 0;vertical-align:middle;}</style>
+<p class="badges"><a href="https://doi.org/10.1186/s13059-026-04063-5"><img src="https://img.shields.io/badge/Genome%20Biology-2026-0a7bbc" alt="Genome Biology 2026"></a> <a href="https://benchmarking-cci.readthedocs.io/en/latest/"><img src="https://readthedocs.org/projects/benchmarking-cci/badge/?version=latest" alt="Documentation"></a> <a href="https://github.com/LitingKu/Benchmarking-CCI/stargazers"><img src="https://img.shields.io/github/stars/LitingKu/Benchmarking-CCI?style=social" alt="GitHub stars"></a></p>
 
 <a href="https://github.com/LitingKu/Benchmarking-CCI" target="_blank">Code on GitHub</a> · <a href="https://benchmarking-cci.readthedocs.io/en/latest/index.html" target="_blank">Documentation</a> · <a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">Paper</a>
 
