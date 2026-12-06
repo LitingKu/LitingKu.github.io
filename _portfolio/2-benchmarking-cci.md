@@ -4,7 +4,7 @@ excerpt: "Code and analysis workflows for our <em>Genome Biology</em> (2026) ben
 collection: portfolio
 ---
 
-<a href="https://github.com/LitingKu/Benchmarking-CCI" target="_blank">Code on GitHub</a> · <a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">Paper</a>
+<a href="https://github.com/LitingKu/Benchmarking-CCI" target="_blank">Code on GitHub</a> · <a href="https://benchmarking-cci.readthedocs.io/en/latest/index.html" target="_blank">Documentation</a> · <a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">Paper</a>
 
 This repository contains the source code and analysis workflows used to benchmark computational methods for inferring cell–cell interactions from spatially resolved transcriptomics data.
 

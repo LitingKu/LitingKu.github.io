@@ -5,7 +5,12 @@ author_profile: false
 ---
 
 <style>
-  .cv-toolbar { display: flex; justify-content: flex-end; margin: -0.5em 0 1em; }
+  .cv-toolbar { display: flex; flex-wrap: wrap; gap: 0.6em; justify-content: space-between; align-items: center; margin: -0.5em 0 1.2em; }
+  .cv-switch { display: inline-flex; border: 1px solid #52adc8; border-radius: 4px; overflow: hidden; }
+  .cv-switch button {
+    border: 0; background: transparent; color: #52adc8; padding: 0.45em 1em; font-size: 0.9em; cursor: pointer;
+  }
+  .cv-switch button.active { background: #52adc8; color: #fff; }
   .cv-download {
     display: inline-block; padding: 0.45em 1em; border: 1px solid #52adc8; border-radius: 4px;
     color: #52adc8; text-decoration: none; font-size: 0.9em;
@@ -19,38 +24,63 @@ author_profile: false
 </style>
 
 <div class="cv-toolbar">
-  <a class="cv-download" href="/files/LitingKu_CV.pdf" download>⬇ Download PDF</a>
+  <div class="cv-switch" role="tablist">
+    <button type="button" class="active" data-pdf="/files/LitingKu_CV.pdf" data-name="CV">Academic CV</button>
+    <button type="button" data-pdf="/files/LitingKu_Resume.pdf" data-name="Résumé">Résumé</button>
+  </div>
+  <a class="cv-download" id="cv-download" href="/files/LitingKu_CV.pdf" download>⬇ Download CV (PDF)</a>
 </div>
 
-<div id="cv-pages"><p id="cv-status">Loading CV… If it doesn't appear, <a href="/files/LitingKu_CV.pdf">open the PDF here</a>.</p></div>
+<div id="cv-pages"><p id="cv-status">Loading… If it doesn't appear, <a href="/files/LitingKu_CV.pdf">open the PDF here</a>.</p></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function () {
-  var url = "/files/LitingKu_CV.pdf";
   var box = document.getElementById("cv-pages");
+  var dl = document.getElementById("cv-download");
+  var buttons = document.querySelectorAll(".cv-switch button");
+  var current = 0;
   if (!window.pdfjsLib) { return; }
   pdfjsLib.GlobalWorkerOptions.workerSrc =
     "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-  pdfjsLib.getDocument(url).promise.then(function (pdf) {
-    box.innerHTML = "";
-    var ratio = window.devicePixelRatio || 1;
-    var chain = Promise.resolve();
-    for (var n = 1; n <= pdf.numPages; n++) {
-      (function (n) {
-        chain = chain.then(function () {
-          return pdf.getPage(n).then(function (page) {
-            var width = box.clientWidth || 800;
-            var base = page.getViewport({ scale: 1 });
-            var vp = page.getViewport({ scale: (width / base.width) * ratio });
-            var canvas = document.createElement("canvas");
-            canvas.width = vp.width; canvas.height = vp.height;
-            box.appendChild(canvas);
-            return page.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+
+  function show(url) {
+    var token = ++current;
+    box.innerHTML = '<p id="cv-status">Loading… If it doesn\'t appear, <a href="' + url + '">open the PDF here</a>.</p>';
+    pdfjsLib.getDocument(url).promise.then(function (pdf) {
+      if (token !== current) { return; }
+      box.innerHTML = "";
+      var ratio = window.devicePixelRatio || 1;
+      var chain = Promise.resolve();
+      for (var n = 1; n <= pdf.numPages; n++) {
+        (function (n) {
+          chain = chain.then(function () {
+            if (token !== current) { return; }
+            return pdf.getPage(n).then(function (page) {
+              var width = box.clientWidth || 800;
+              var base = page.getViewport({ scale: 1 });
+              var vp = page.getViewport({ scale: (width / base.width) * ratio });
+              var canvas = document.createElement("canvas");
+              canvas.width = vp.width; canvas.height = vp.height;
+              box.appendChild(canvas);
+              return page.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+            });
           });
-        });
-      })(n);
-    }
-  }).catch(function () { /* fallback link stays visible */ });
+        })(n);
+      }
+    }).catch(function () {});
+  }
+
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () {
+      for (var j = 0; j < buttons.length; j++) { buttons[j].classList.remove("active"); }
+      this.classList.add("active");
+      var url = this.getAttribute("data-pdf");
+      dl.href = url;
+      dl.textContent = "⬇ Download " + this.getAttribute("data-name") + " (PDF)";
+      show(url);
+    });
+  }
+  show("/files/LitingKu_CV.pdf");
 })();
 </script>
