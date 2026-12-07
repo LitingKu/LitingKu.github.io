@@ -30,7 +30,7 @@ Before coming to Houston, I received my M.S. in Biostatistics from Yale Universi
 
 **Outside of research**
 
-Outside of research, I love exploring parks, hiking, drawing, playing music and bowling.
+I love exploring parks, hiking, drawing, playing music and bowling.٩(˃̶͈̀௰˂̶͈́)و
 
 <div class="hobby-grid">
   <figure><img src="/images/personal/park.jpg" alt="Sunset over a lake in a park"><figcaption>Exploring parks</figcaption></figure>
