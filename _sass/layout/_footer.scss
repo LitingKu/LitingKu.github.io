@@ -102,3 +102,28 @@
     }
   }
 }
+
+/* ==========================================================================
+   THINNER FOOTER: follow links and copyright on one line, less padding
+   ========================================================================== */
+
+.page__footer footer {
+  margin-top: 0.35em;
+  padding-bottom: 0.35em;
+}
+
+.page__footer-follow {
+  display: inline-block;
+  margin-right: 1.5em;
+  vertical-align: middle;
+
+  li {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+.page__footer-copyright {
+  display: inline-block;
+  vertical-align: middle;
+}
