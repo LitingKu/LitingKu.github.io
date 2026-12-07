@@ -8,7 +8,7 @@ You can edit every file below right on GitHub: open the file, click the ✏️ p
 
 | What | File |
 |---|---|
-| Name, sidebar bio, location, school, email, GitHub/LinkedIn/Scholar links | `_config.yml` (the `author:` section) |
+| Name, sidebar bio, location, hometown, school, email, GitHub/LinkedIn/Scholar links | `_config.yml` (the `author:` section) |
 | "About me" text | `_pages/about.md` |
 | Publications (paper and code links) | `_pages/publications.md` |
 | Talks, posters and awards | `_pages/talks-awards.md` |

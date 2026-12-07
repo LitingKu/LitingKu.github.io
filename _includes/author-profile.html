@@ -171,6 +171,9 @@
       {% if author.zhihu %}
       <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
+      {% if author.hometown %}
+        <li class="author__desktop author__hometown"><i class="fas fa-fw fa-earth-asia icon-pad-right" aria-hidden="true"></i>{{ author.hometown }}</li>
+      {% endif %}
     </ul>
   </div>
 </div>
