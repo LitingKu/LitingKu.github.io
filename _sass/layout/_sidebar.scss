@@ -309,6 +309,21 @@
     white-space: nowrap;
   }
 
+  /* let long text lines (location, school, hometown) wrap instead of being cut off */
+  li.author__desktop {
+    display: flex;
+    align-items: baseline;
+    white-space: normal;
+
+    i { flex: none; }
+  }
+
+  li.author__hometown {
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
