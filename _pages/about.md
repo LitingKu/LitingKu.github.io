@@ -30,16 +30,18 @@ Before coming to Houston, I received my M.S. in Biostatistics from Yale Universi
 
 **Outside of research**
 
-Outside of research, I love exploring parks, hiking, drawing and playing the piano.
+Outside of research, I love exploring parks, hiking, drawing and playing music.
 
 <div class="hobby-grid">
   <figure><img src="/images/personal/park.jpg" alt="Sunset over a lake in a park"><figcaption>Exploring parks</figcaption></figure>
   <figure><img src="/images/personal/hiking.jpg" alt="Li-Ting hiking beside a turquoise alpine lake"><figcaption>Hiking</figcaption></figure>
   <figure><img src="/images/personal/drawing.jpg" alt="Li-Ting's colored-pencil drawing of a barn owl"><figcaption>Drawing</figcaption></figure>
+  <figure><img src="/images/personal/music.jpg" alt="Li-Ting playing the cello on stage"><figcaption>Playing music</figcaption></figure>
 </div>
 
 <style>
-  .hobby-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8em; margin-top: 0.8em; max-width: 640px; }
+  .hobby-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8em; margin-top: 0.8em; max-width: 760px; }
+  @media (max-width: 600px) { .hobby-grid { grid-template-columns: repeat(2, 1fr); } }
   .hobby-grid figure { margin: 0; }
   .hobby-grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; display: block; }
   .hobby-grid figcaption { font-size: 0.75em; color: #7a7a7a; text-align: center; margin-top: 0.3em; }
