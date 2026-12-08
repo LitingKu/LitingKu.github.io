@@ -24,7 +24,8 @@ repository               : "LitingKu/LitingKu.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Li-Ting Ku (辜莉婷)"
+  name             : "Li-Ting Ku"
+  name_native      : "辜莉婷"   
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Student in Biostatistics"
   location         : "Houston, TX, USA"
