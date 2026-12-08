@@ -11,7 +11,7 @@ I am a Ph.D. candidate in BDADS (Biostatistics) at the <a href="https://gsbs.uth
 
 I develop statistical frameworks for high-dimensional spatial transcriptomics data that identify where in a tissue, and between which cell types, cells are communicating. My work draws on statistical modeling, hypothesis testing and large-scale benchmarking. I evaluate new methods through simulation studies, real-data analyses and comparisons with existing tools, as well as by relating their findings to clinical outcomes, such as survival in TCGA cancer cohorts. This work includes <a href="https://github.com/LitingKu/SpaCCI" target="_blank">SpaCCI</a>, an R package for spatially aware cell–cell interaction analysis, and a <a href="https://doi.org/10.1186/s13059-026-04063-5" target="_blank">benchmark of cell–cell interaction tools</a> published in <em>Genome Biology</em>. I also collaborate with biomedical researchers on single-cell and spatial transcriptomics studies in cancer and other diseases, from designing statistical analysis plans to building the analysis workflows. Aside form this, during a rotation with <a href="https://faculty.mdanderson.org/profiles/ying_yuan.html" target="_blank">Dr. Ying Yuan</a>, I implemented a Bayesian adaptive clinical trial design. I'm interested in translational research to identify disease, cancer-related cellular interactions and therapeutic targets and am also interested in bringing Causal inference,Bayesian inference and machine learning approaches to spatial and single-cell genomics.
 
-Before coming to Houston, I received my M.S. in Biostatistics from <a href="https://ysph.yale.edu/research/department-research/biostatistics/" target="_blank">Yale University</a> (2023). For two years I was a research assistant working with <a href="https://medicine.yale.edu/lab/escobar-hoyos/members/" target="_blank">Dr. Luisa Escobar-Hoyos</a>, where I developed statistical analysis plans, advised on study sample size, and analyzed RNA-seq data and alternative splicing in pancreatic and lung cancer, and I also worked with <a href="https://ysph.yale.edu/profile/hongyu-zhao/" target="_blank">Dr. Hongyu Zhao</a> on deep learning method in single-cell and T-cell receptor analysis. My master's thesis, advised by Dr. Xin Zhou, developed power calculation methods for cluster randomized trials. I earned my B.S. in Mathematics from the Department of Mathematics at <a href="https://cantor.math.ntnu.edu.tw" target="_blank">National Taiwan Normal University</a> (2020), spent a year as an exchange student at the Faculty of Mathematics and Natural Sciences in <a href="https://www.mn.uio.no/english/" target="_blank">University of Oslo</a> (2018), and taught secondary school mathematics in Taipei, Taiwan (2021).
+Before coming to Houston, I received my M.S. in Biostatistics from <a href="https://ysph.yale.edu/research/department-research/biostatistics/" target="_blank">Yale University</a> (2023). For two years I was a research assistant working with <a href="https://medicine.yale.edu/lab/escobar-hoyos/members/" target="_blank">Dr. Luisa Escobar-Hoyos</a>, where I developed statistical analysis plans, advised on study sample size, and analyzed RNA-seq data and alternative splicing in pancreatic and lung cancer, and I also worked with <a href="https://ysph.yale.edu/profile/hongyu-zhao/" target="_blank">Dr. Hongyu Zhao</a> on deep learning method in single-cell and T-cell receptor analysis. My master's thesis, advised by Dr. Xin Zhou, developed power calculation methods for cluster randomized trials. I earned my B.S. in Mathematics from the Department of Mathematics at <a href="https://cantor.math.ntnu.edu.tw" target="_blank">National Taiwan Normal University</a> (2020), spent a year as an exchange student at the Faculty of Mathematics and Natural Sciences in <a href="https://www.mn.uio.no/english/" target="_blank">University of Oslo, Norway</a> (2018), and taught secondary school mathematics in Taipei, Taiwan (2021).
 
 **Research interests**
 
@@ -22,9 +22,11 @@ Before coming to Houston, I received my M.S. in Biostatistics from <a href="http
 - Bayesian inference and machine learning for genomic data
 
 *Applications*
-- Spatial transcriptomics and single-cell genomics
-- Cell–cell communication and the tumor microenvironment
 - Translational cancer research
+- Cell–cell communication and the tumor microenvironment
+- Spatial transcriptomics and single-cell genomics
+
+
 
 **Outside of research**
 
