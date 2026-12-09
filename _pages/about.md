@@ -17,16 +17,8 @@ Before Houston, I received my M.S. in Biostatistics from <a href="https://ysph.y
 
 **Research interests**
 
-*Statistical methodology*
-- Statistical method development and hypothesis testing
-- Statistical modeling of high-dimensional genomic data
-- Simulation studies, power analysis and benchmarking of statistical and computational methods
-- Bayesian inference and machine learning for genomic data
-
-*Applications*
-- Translational cancer research
-- Cell–cell communication and the tumor microenvironment
-- Spatial transcriptomics and single-cell genomics
+*Methods:* statistical method development and hypothesis testing · high-dimensional genomic data · simulation and benchmarking · causal inference, Bayesian methods and machine learning<br>
+*Applications:* spatial transcriptomics and single-cell genomics · cell–cell communication · tumor microenvironment · translational cancer research
 
 
 
